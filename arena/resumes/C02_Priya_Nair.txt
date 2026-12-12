@@ -1,0 +1,21 @@
+Priya Nair
+Email: priya.nair@mail.com
+Phone: +91 98860 22002
+Location: Chennai, India
+
+SUMMARY
+Engineer focused on turning data into dependable products.
+
+EXPERIENCE
+Machine Learning Engineer | Zenith Labs | Aug 2022 - Present
+- Owned end-to-end delivery of key product features
+- Collaborated with cross-functional teams to meet quarterly goals
+Junior Data Scientist | Insightly | Jan 2021 - Jul 2022
+- Owned end-to-end delivery of key product features
+- Collaborated with cross-functional teams to meet quarterly goals
+
+EDUCATION
+B.Tech in Computer Science and Engineering | NIT Trichy | 2020
+
+SKILLS
+python3, ml, sql, git, docker, pytorch, nlp, aws

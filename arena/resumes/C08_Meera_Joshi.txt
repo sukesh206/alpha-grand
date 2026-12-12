@@ -1,0 +1,18 @@
+Meera Joshi
+Email: meera.joshi@mail.com
+Phone: +91 98330 88008
+Location: Mumbai, India
+
+SUMMARY
+Analyst who turns numbers into clear stories.
+
+EXPERIENCE
+Data Analyst | TradeWorks | May 2021 - Present
+- Owned end-to-end delivery of key product features
+- Collaborated with cross-functional teams to meet quarterly goals
+
+EDUCATION
+B.Com in Commerce | Mumbai University | 2020
+
+SKILLS
+postgres, python3, excel, tableau, git

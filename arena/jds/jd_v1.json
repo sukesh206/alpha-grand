@@ -1,0 +1,28 @@
+{
+  "title": "Machine Learning Engineer",
+  "description": "Build and deploy ML models and NLP features for our product. 3+ years experience, Python and SQL, containerised deployments.",
+  "required_skills": [
+    "python",
+    "machine learning",
+    "sql",
+    "git",
+    "docker"
+  ],
+  "preferred_skills": [
+    "pytorch",
+    "nlp",
+    "aws",
+    "kubernetes",
+    "llm"
+  ],
+  "min_years_experience": 3,
+  "min_education": "bachelor",
+  "relevant_titles": [
+    "machine learning",
+    "ml",
+    "ai",
+    "data scientist",
+    "nlp",
+    "research"
+  ]
+}

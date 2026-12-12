@@ -1,0 +1,18 @@
+Imran Qureshi
+Email: imran.qureshi@mail.com
+Phone: +91 98111 15015
+Location: Noida, India
+
+SUMMARY
+Web developer building fast and accessible storefronts.
+
+WORK EXPERIENCE
+Full Stack Developer | ShopSphere | Feb 2022 - Present
+- Owned end-to-end delivery of key product features
+- Collaborated with cross-functional teams to meet quarterly goals
+
+EDUCATION
+B.Tech in Computer Science | AKTU Lucknow | 2021
+
+TECHNICAL SKILLS
+javascript, reactjs, node.js, postgresql, github, docker, amazon web services

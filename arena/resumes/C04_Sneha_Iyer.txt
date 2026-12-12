@@ -1,0 +1,24 @@
+Sneha Iyer
+Email: sneha.iyer@mail.com
+Phone: +91 97311 44004
+Location: Pune, India
+
+SUMMARY
+Builder of conversational products for enterprise customers.
+
+EXPERIENCE
+AI Engineer | Convo Systems | Jun 2023 - Present
+- Owned end-to-end delivery of key product features
+- Collaborated with cross-functional teams to meet quarterly goals
+Software Engineer | Convo Systems | Jul 2021 - May 2023
+- Owned end-to-end delivery of key product features
+- Collaborated with cross-functional teams to meet quarterly goals
+
+EDUCATION
+B.E. in Computer Science | PICT Pune | 2021
+
+SKILLS
+python3, ml, postgres, git, docker, llm, langchain, aws, nlp
+
+PROJECTS
+- Customer support assistant for enterprise clients

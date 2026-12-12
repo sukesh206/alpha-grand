@@ -1,0 +1,17 @@
+Divya Menon
+Email: divya.menon@mail.com
+Phone: +91 97400 10010
+Location: Kochi, India
+
+SUMMARY
+Fresh graduate with hands-on academic projects.
+
+EDUCATION
+B.E. in Computer Science | CUSAT Kochi | 2026
+
+SKILLS
+python3, ml, nlp, pytorch
+
+PROJECTS
+- Sentiment classification of product reviews
+- Resume parser prototype

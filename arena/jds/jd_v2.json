@@ -1,0 +1,28 @@
+{
+  "title": "LLM Platform Engineer",
+  "description": "REQUIREMENTS CHANGED: now a cloud-heavy role operating LLM services. 4+ years experience.",
+  "required_skills": [
+    "python",
+    "llm",
+    "aws",
+    "kubernetes",
+    "docker"
+  ],
+  "preferred_skills": [
+    "pytorch",
+    "sql",
+    "machine learning",
+    "git"
+  ],
+  "min_years_experience": 4,
+  "min_education": "bachelor",
+  "relevant_titles": [
+    "machine learning",
+    "ai",
+    "llm",
+    "devops",
+    "cloud",
+    "platform",
+    "backend"
+  ]
+}

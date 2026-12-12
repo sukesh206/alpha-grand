@@ -1,0 +1,16 @@
+rank,candidate_id,name,score,tier,matched_required,missing_required,matched_preferred,total_years,relevant_years
+1,C01_Aarav_Mehta,Aarav Mehta,100.0,Strong match,python; llm; aws; kubernetes; docker,,pytorch; sql; machine learning; git,7.4,7.4
+2,C04_Sneha_Iyer,Sneha Iyer,86.2,Strong match,python; llm; aws; docker,kubernetes,sql; machine learning; git,5.3,3.5
+3,C05_Karthik_Rao,Karthik Rao,82.5,Strong match,python; aws; kubernetes; docker,llm,sql; git,7.9,7.9
+4,C02_Priya_Nair,Priya Nair,80.0,Strong match,python; aws; docker,llm; kubernetes,pytorch; sql; machine learning; git,5.8,4.3
+5,C07_Vikram_Patel,Vikram Patel,78.8,Strong match,python; aws; kubernetes; docker,llm,git,8.2,8.2
+6,C09_Arjun_Reddy,Arjun Reddy,60.0,Good match,python; docker,llm; aws; kubernetes,pytorch; sql; machine learning; git,4.7,4.7
+7,C13_Suresh_Kumar,Suresh Kumar,47.2,Partial match,aws; docker,python; llm; kubernetes,sql; git,6.5,0.0
+8,C14_Neha_Gupta,Neha Gupta,45.5,Partial match,python; llm,aws; kubernetes; docker,pytorch; machine learning; git,2.8,0.0
+9,C15_Imran_Qureshi,Imran Qureshi,44.7,Partial match,aws; docker,python; llm; kubernetes,sql; git,4.8,0.0
+10,C03_Rohan_Das,Rohan Das,41.3,Partial match,python,llm; aws; kubernetes; docker,sql; machine learning; git,6.7,0.0
+11,C06_Ananya_Singh,Ananya Singh,38.8,Partial match,python,llm; aws; kubernetes; docker,sql; machine learning; git,0.5,0.5
+12,C08_Meera_Joshi,Meera Joshi,35.9,Partial match,python,llm; aws; kubernetes; docker,sql; git,5.6,0.0
+13,C10_Divya_Menon,Divya Menon,27.5,Weak match,python,llm; aws; kubernetes; docker,pytorch; machine learning,0.0,0.0
+14,C11_Rahul_Khanna,Rahul Khanna,21.7,Not a fit,,python; llm; aws; kubernetes; docker,,7.8,0.0
+15,C12_Fatima_Sheikh,Fatima Sheikh,17.9,Not a fit,,python; llm; aws; kubernetes; docker,,8.6,0.0

@@ -1,0 +1,18 @@
+Suresh Kumar
+Email: suresh.kumar@mail.com
+Phone: +91 99620 13013
+Location: Chennai, India
+
+SUMMARY
+Enterprise developer building banking platforms.
+
+WORK EXPERIENCE
+Java Developer | BankTech | Jun 2020 - Present
+- Owned end-to-end delivery of key product features
+- Collaborated with cross-functional teams to meet quarterly goals
+
+EDUCATION
+B.E. in Computer Science | Anna University | 2019
+
+TECHNICAL SKILLS
+java, spring boot, mysql, github, docker, amazon web services

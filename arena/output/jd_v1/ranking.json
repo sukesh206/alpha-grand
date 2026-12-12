@@ -1,0 +1,577 @@
+[
+  {
+    "candidate_id": "C01_Aarav_Mehta",
+    "name": "Aarav Mehta",
+    "matched_required": [
+      "python",
+      "machine learning",
+      "sql",
+      "git",
+      "docker"
+    ],
+    "missing_required": [],
+    "matched_preferred": [
+      "pytorch",
+      "nlp",
+      "aws",
+      "kubernetes",
+      "llm"
+    ],
+    "missing_preferred": [],
+    "extra_skills": [],
+    "total_years": 7.4,
+    "relevant_years": 7.4,
+    "components": {
+      "required_skills": 1.0,
+      "preferred_skills": 1.0,
+      "experience": 1.0,
+      "education": 1.0,
+      "title_relevance": 1.0
+    },
+    "score": 100.0,
+    "required_coverage": 1.0,
+    "rank": 1,
+    "tier": "Strong match",
+    "rationale": "5/5 required, 5/5 preferred skills; 7.4 relevant of 7.4 total years"
+  },
+  {
+    "candidate_id": "C02_Priya_Nair",
+    "name": "Priya Nair",
+    "matched_required": [
+      "python",
+      "machine learning",
+      "sql",
+      "git",
+      "docker"
+    ],
+    "missing_required": [],
+    "matched_preferred": [
+      "pytorch",
+      "nlp",
+      "aws"
+    ],
+    "missing_preferred": [
+      "kubernetes",
+      "llm"
+    ],
+    "extra_skills": [],
+    "total_years": 5.8,
+    "relevant_years": 5.8,
+    "components": {
+      "required_skills": 1.0,
+      "preferred_skills": 0.6,
+      "experience": 1.0,
+      "education": 1.0,
+      "title_relevance": 1.0
+    },
+    "score": 94.0,
+    "required_coverage": 1.0,
+    "rank": 2,
+    "tier": "Strong match",
+    "rationale": "5/5 required, 3/5 preferred skills; 5.8 relevant of 5.8 total years"
+  },
+  {
+    "candidate_id": "C04_Sneha_Iyer",
+    "name": "Sneha Iyer",
+    "matched_required": [
+      "python",
+      "machine learning",
+      "sql",
+      "git",
+      "docker"
+    ],
+    "missing_required": [],
+    "matched_preferred": [
+      "nlp",
+      "aws",
+      "llm"
+    ],
+    "missing_preferred": [
+      "pytorch",
+      "kubernetes"
+    ],
+    "extra_skills": [
+      "langchain"
+    ],
+    "total_years": 5.3,
+    "relevant_years": 3.5,
+    "components": {
+      "required_skills": 1.0,
+      "preferred_skills": 0.6,
+      "experience": 1.0,
+      "education": 1.0,
+      "title_relevance": 1.0
+    },
+    "score": 94.0,
+    "required_coverage": 1.0,
+    "rank": 3,
+    "tier": "Strong match",
+    "rationale": "5/5 required, 3/5 preferred skills; 3.5 relevant of 5.3 total years"
+  },
+  {
+    "candidate_id": "C09_Arjun_Reddy",
+    "name": "Arjun Reddy",
+    "matched_required": [
+      "python",
+      "machine learning",
+      "sql",
+      "git",
+      "docker"
+    ],
+    "missing_required": [],
+    "matched_preferred": [
+      "pytorch"
+    ],
+    "missing_preferred": [
+      "nlp",
+      "aws",
+      "kubernetes",
+      "llm"
+    ],
+    "extra_skills": [],
+    "total_years": 4.7,
+    "relevant_years": 4.7,
+    "components": {
+      "required_skills": 1.0,
+      "preferred_skills": 0.2,
+      "experience": 1.0,
+      "education": 0.0,
+      "title_relevance": 1.0
+    },
+    "score": 78.0,
+    "required_coverage": 1.0,
+    "rank": 4,
+    "tier": "Strong match",
+    "rationale": "5/5 required, 1/5 preferred skills; 4.7 relevant of 4.7 total years"
+  },
+  {
+    "candidate_id": "C03_Rohan_Das",
+    "name": "Rohan Das",
+    "matched_required": [
+      "python",
+      "machine learning",
+      "sql",
+      "git"
+    ],
+    "missing_required": [
+      "docker"
+    ],
+    "matched_preferred": [],
+    "missing_preferred": [
+      "pytorch",
+      "nlp",
+      "aws",
+      "kubernetes",
+      "llm"
+    ],
+    "extra_skills": [
+      "scikit-learn",
+      "tableau",
+      "tensorflow"
+    ],
+    "total_years": 6.7,
+    "relevant_years": 6.7,
+    "components": {
+      "required_skills": 0.8,
+      "preferred_skills": 0.0,
+      "experience": 1.0,
+      "education": 1.0,
+      "title_relevance": 1.0
+    },
+    "score": 75.0,
+    "required_coverage": 0.8,
+    "rank": 5,
+    "tier": "Strong match",
+    "rationale": "4/5 required, 0/5 preferred skills; 6.7 relevant of 6.7 total years"
+  },
+  {
+    "candidate_id": "C14_Neha_Gupta",
+    "name": "Neha Gupta",
+    "matched_required": [
+      "python",
+      "machine learning",
+      "git"
+    ],
+    "missing_required": [
+      "sql",
+      "docker"
+    ],
+    "matched_preferred": [
+      "pytorch",
+      "nlp",
+      "llm"
+    ],
+    "missing_preferred": [
+      "aws",
+      "kubernetes"
+    ],
+    "extra_skills": [],
+    "total_years": 2.8,
+    "relevant_years": 2.8,
+    "components": {
+      "required_skills": 0.6,
+      "preferred_skills": 0.6,
+      "experience": 0.933,
+      "education": 1.0,
+      "title_relevance": 1.0
+    },
+    "score": 72.7,
+    "required_coverage": 0.6,
+    "rank": 6,
+    "tier": "Strong match",
+    "rationale": "3/5 required, 3/5 preferred skills; 2.8 relevant of 2.8 total years"
+  },
+  {
+    "candidate_id": "C05_Karthik_Rao",
+    "name": "Karthik Rao",
+    "matched_required": [
+      "python",
+      "sql",
+      "git",
+      "docker"
+    ],
+    "missing_required": [
+      "machine learning"
+    ],
+    "matched_preferred": [
+      "aws",
+      "kubernetes"
+    ],
+    "missing_preferred": [
+      "pytorch",
+      "nlp",
+      "llm"
+    ],
+    "extra_skills": [
+      "ci/cd",
+      "django"
+    ],
+    "total_years": 7.9,
+    "relevant_years": 0.0,
+    "components": {
+      "required_skills": 0.8,
+      "preferred_skills": 0.4,
+      "experience": 0.79,
+      "education": 1.0,
+      "title_relevance": 0.0
+    },
+    "score": 71.8,
+    "required_coverage": 0.8,
+    "rank": 7,
+    "tier": "Strong match",
+    "rationale": "4/5 required, 2/5 preferred skills; 0.0 relevant of 7.9 total years"
+  },
+  {
+    "candidate_id": "C07_Vikram_Patel",
+    "name": "Vikram Patel",
+    "matched_required": [
+      "python",
+      "git",
+      "docker"
+    ],
+    "missing_required": [
+      "machine learning",
+      "sql"
+    ],
+    "matched_preferred": [
+      "aws",
+      "kubernetes"
+    ],
+    "missing_preferred": [
+      "pytorch",
+      "nlp",
+      "llm"
+    ],
+    "extra_skills": [
+      "ci/cd",
+      "terraform"
+    ],
+    "total_years": 8.2,
+    "relevant_years": 0.0,
+    "components": {
+      "required_skills": 0.6,
+      "preferred_skills": 0.4,
+      "experience": 0.82,
+      "education": 1.0,
+      "title_relevance": 0.0
+    },
+    "score": 62.4,
+    "required_coverage": 0.6,
+    "rank": 8,
+    "tier": "Good match",
+    "rationale": "3/5 required, 2/5 preferred skills; 0.0 relevant of 8.2 total years"
+  },
+  {
+    "candidate_id": "C06_Ananya_Singh",
+    "name": "Ananya Singh",
+    "matched_required": [
+      "python",
+      "machine learning",
+      "sql",
+      "git"
+    ],
+    "missing_required": [
+      "docker"
+    ],
+    "matched_preferred": [],
+    "missing_preferred": [
+      "pytorch",
+      "nlp",
+      "aws",
+      "kubernetes",
+      "llm"
+    ],
+    "extra_skills": [],
+    "total_years": 0.5,
+    "relevant_years": 0.5,
+    "components": {
+      "required_skills": 0.8,
+      "preferred_skills": 0.0,
+      "experience": 0.167,
+      "education": 1.0,
+      "title_relevance": 1.0
+    },
+    "score": 58.3,
+    "required_coverage": 0.8,
+    "rank": 9,
+    "tier": "Good match",
+    "rationale": "4/5 required, 0/5 preferred skills; 0.5 relevant of 0.5 total years"
+  },
+  {
+    "candidate_id": "C13_Suresh_Kumar",
+    "name": "Suresh Kumar",
+    "matched_required": [
+      "sql",
+      "git",
+      "docker"
+    ],
+    "missing_required": [
+      "python",
+      "machine learning"
+    ],
+    "matched_preferred": [
+      "aws"
+    ],
+    "missing_preferred": [
+      "pytorch",
+      "nlp",
+      "kubernetes",
+      "llm"
+    ],
+    "extra_skills": [
+      "java",
+      "spring"
+    ],
+    "total_years": 6.5,
+    "relevant_years": 0.0,
+    "components": {
+      "required_skills": 0.6,
+      "preferred_skills": 0.2,
+      "experience": 0.65,
+      "education": 1.0,
+      "title_relevance": 0.0
+    },
+    "score": 56.0,
+    "required_coverage": 0.6,
+    "rank": 10,
+    "tier": "Good match",
+    "rationale": "3/5 required, 1/5 preferred skills; 0.0 relevant of 6.5 total years"
+  },
+  {
+    "candidate_id": "C15_Imran_Qureshi",
+    "name": "Imran Qureshi",
+    "matched_required": [
+      "sql",
+      "git",
+      "docker"
+    ],
+    "missing_required": [
+      "python",
+      "machine learning"
+    ],
+    "matched_preferred": [
+      "aws"
+    ],
+    "missing_preferred": [
+      "pytorch",
+      "nlp",
+      "kubernetes",
+      "llm"
+    ],
+    "extra_skills": [
+      "javascript",
+      "nodejs",
+      "react"
+    ],
+    "total_years": 4.8,
+    "relevant_years": 0.0,
+    "components": {
+      "required_skills": 0.6,
+      "preferred_skills": 0.2,
+      "experience": 0.48,
+      "education": 1.0,
+      "title_relevance": 0.0
+    },
+    "score": 52.6,
+    "required_coverage": 0.6,
+    "rank": 11,
+    "tier": "Good match",
+    "rationale": "3/5 required, 1/5 preferred skills; 0.0 relevant of 4.8 total years"
+  },
+  {
+    "candidate_id": "C08_Meera_Joshi",
+    "name": "Meera Joshi",
+    "matched_required": [
+      "python",
+      "sql",
+      "git"
+    ],
+    "missing_required": [
+      "machine learning",
+      "docker"
+    ],
+    "matched_preferred": [],
+    "missing_preferred": [
+      "pytorch",
+      "nlp",
+      "aws",
+      "kubernetes",
+      "llm"
+    ],
+    "extra_skills": [
+      "excel",
+      "tableau"
+    ],
+    "total_years": 5.6,
+    "relevant_years": 0.0,
+    "components": {
+      "required_skills": 0.6,
+      "preferred_skills": 0.0,
+      "experience": 0.56,
+      "education": 1.0,
+      "title_relevance": 0.0
+    },
+    "score": 51.2,
+    "required_coverage": 0.6,
+    "rank": 12,
+    "tier": "Good match",
+    "rationale": "3/5 required, 0/5 preferred skills; 0.0 relevant of 5.6 total years"
+  },
+  {
+    "candidate_id": "C10_Divya_Menon",
+    "name": "Divya Menon",
+    "matched_required": [
+      "python",
+      "machine learning"
+    ],
+    "missing_required": [
+      "sql",
+      "git",
+      "docker"
+    ],
+    "matched_preferred": [
+      "pytorch",
+      "nlp"
+    ],
+    "missing_preferred": [
+      "aws",
+      "kubernetes",
+      "llm"
+    ],
+    "extra_skills": [],
+    "total_years": 0.0,
+    "relevant_years": 0.0,
+    "components": {
+      "required_skills": 0.4,
+      "preferred_skills": 0.4,
+      "experience": 0.0,
+      "education": 1.0,
+      "title_relevance": 0.0
+    },
+    "score": 36.0,
+    "required_coverage": 0.4,
+    "rank": 13,
+    "tier": "Partial match",
+    "rationale": "2/5 required, 2/5 preferred skills; 0.0 relevant of 0.0 total years"
+  },
+  {
+    "candidate_id": "C11_Rahul_Khanna",
+    "name": "Rahul Khanna",
+    "matched_required": [],
+    "missing_required": [
+      "python",
+      "machine learning",
+      "sql",
+      "git",
+      "docker"
+    ],
+    "matched_preferred": [],
+    "missing_preferred": [
+      "pytorch",
+      "nlp",
+      "aws",
+      "kubernetes",
+      "llm"
+    ],
+    "extra_skills": [
+      "content marketing",
+      "excel",
+      "google analytics",
+      "seo",
+      "team management"
+    ],
+    "total_years": 7.8,
+    "relevant_years": 0.0,
+    "components": {
+      "required_skills": 0.0,
+      "preferred_skills": 0.0,
+      "experience": 0.78,
+      "education": 1.0,
+      "title_relevance": 0.0
+    },
+    "score": 25.6,
+    "required_coverage": 0.0,
+    "rank": 14,
+    "tier": "Not a fit",
+    "rationale": "0/5 required, 0/5 preferred skills; 0.0 relevant of 7.8 total years"
+  },
+  {
+    "candidate_id": "C12_Fatima_Sheikh",
+    "name": "Fatima Sheikh",
+    "matched_required": [],
+    "missing_required": [
+      "python",
+      "machine learning",
+      "sql",
+      "git",
+      "docker"
+    ],
+    "matched_preferred": [],
+    "missing_preferred": [
+      "pytorch",
+      "nlp",
+      "aws",
+      "kubernetes",
+      "llm"
+    ],
+    "extra_skills": [
+      "food safety",
+      "menu planning",
+      "team management"
+    ],
+    "total_years": 8.6,
+    "relevant_years": 0.0,
+    "components": {
+      "required_skills": 0.0,
+      "preferred_skills": 0.0,
+      "experience": 0.86,
+      "education": 0.5,
+      "title_relevance": 0.0
+    },
+    "score": 22.2,
+    "required_coverage": 0.0,
+    "rank": 15,
+    "tier": "Not a fit",
+    "rationale": "0/5 required, 0/5 preferred skills; 0.0 relevant of 8.6 total years"
+  }
+]

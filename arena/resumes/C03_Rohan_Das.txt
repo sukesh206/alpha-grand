@@ -1,0 +1,21 @@
+Rohan Das
+Email: rohan.das@mail.com
+Phone: +91 99001 33003
+Location: Kolkata, India
+
+SUMMARY
+Analytical thinker with a strong statistics background.
+
+WORK EXPERIENCE
+Senior Data Scientist | RetailIQ | Jan 2025 - Present
+- Owned end-to-end delivery of key product features
+- Collaborated with cross-functional teams to meet quarterly goals
+Data Scientist | RetailIQ | Mar 2020 - Dec 2024
+- Owned end-to-end delivery of key product features
+- Collaborated with cross-functional teams to meet quarterly goals
+
+EDUCATION
+M.Sc in Statistics | Presidency University | 2019
+
+TECHNICAL SKILLS
+python, machine learning, postgresql, github, scikit-learn, tensorflow, tableau
