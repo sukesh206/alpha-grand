@@ -1,6 +1,0 @@
-Title: Data Analyst
-Required skills: sql, python, excel, tableau
-Preferred skills: git, machine learning
-Min experience: 2 years
-Min education: bachelor
-Relevant titles: data analyst, analyst, data scientist
